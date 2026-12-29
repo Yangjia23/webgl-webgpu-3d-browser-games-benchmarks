@@ -1,0 +1,28 @@
+{
+  "updated": "2026-12-29",
+  "license": "MIT",
+  "benchmarks": [
+    {
+      "title": "Aftershock 3D WebGPU Destruction Sandbox",
+      "production_url": "https://aftershockgame.org/",
+      "graphics_api": "WebGPU / WebGL 2 Fallback",
+      "viewport": "16:9 Zero-CLS Click-to-Play Stage",
+      "core_mechanics": [
+        "Procedural structural fracture",
+        "Debris rigid-body sleeping thresholds",
+        "Lazy iframe adapter precheck"
+      ]
+    },
+    {
+      "title": "Vectra Games 3D Browser Portal",
+      "production_url": "https://vectragames.com/",
+      "featured_stages": [
+        "https://vectragames.com/",
+        "https://vectragames.com/game/mosquito-game"
+      ],
+      "graphics_api": "WebGL 2 / Three.js / Unity WebGL",
+      "viewport": "16:9 Stage + 34px Unified Control Bar",
+      "catalog_count": 13
+    }
+  ]
+}
