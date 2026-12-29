@@ -1,2 +1,19 @@
-# webgl-webgpu-3d-browser-games-benchmarks
-Open MIT JSON &amp; HTML reference benchmarks for zero-install 3D WebGPU &amp; WebGL 2 browser games: procedural voxel destruction budgets (Aftershock) and zero-CLS 16:9 stage profiles (Vectra Games).
+# WebGL 2 & WebGPU 3D Browser Game Stage Benchmarks
+
+Open MIT reference dataset and architecture notes for running zero-download 3D WebGPU and WebGL 2 games smoothly inside desktop and mobile browsers without layout shift or tab OOM crashes.
+
+## Live Production Benchmarks
+
+1. **Aftershock 3D Destruction Sandbox** — [Aftershock Game](https://aftershockgame.org/) (`https://aftershockgame.org/`)
+   - Click-to-Play WebGPU destruction sandbox stage with lazy adapter initialization, structural fracture physics guides, and keyboard/mouse control reference.
+2. **Vectra Games 3D Browser Portal** — [Vectra Games](https://vectragames.com/) (`https://vectragames.com/`)
+   - Instant-play 3D WebGL browser game collection built around a zero-CLS 16:9 stage and 34px toolbar, including lightweight reflex & 3D arcade stages such as [Mosquito Game 3D](https://vectragames.com/game/mosquito-game).
+
+## Dataset Files
+
+- [`data/stage-benchmarks.json`](data/stage-benchmarks.json) — WebGPU / WebGL 2 rendering profiles, memory budgets, and lazy-loading telemetry hooks.
+- Static HTML Reference Page: `https://yangjia23.github.io/webgl-webgpu-3d-browser-games-benchmarks/`
+
+## License
+
+MIT
