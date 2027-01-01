@@ -14,6 +14,15 @@ Open MIT reference dataset and architecture notes for running zero-download 3D W
 - [`data/stage-benchmarks.json`](data/stage-benchmarks.json) — WebGPU / WebGL 2 rendering profiles, memory budgets, and lazy-loading telemetry hooks.
 - Static HTML Reference Page: `https://yangjia23.github.io/webgl-webgpu-3d-browser-games-benchmarks/`
 
+
+## 3. Instanced Swarm & Spatial-Hash Collision Profile — Mosquito Game (Spawn v100)
+
+- **Live WebGL Build**: **[Mosquito Game — Play Free Online](https://mosquitogame.org/)** (also mirrored in the [Vectra Games Mosquito Game stage](https://vectragames.com/game/mosquito-game))
+- **Rendering & Simulation Budget**:
+  - **100+ active 3D agents** rendered via single-mesh GPU instancing (`InstancedMesh` transform matrix buffer updates per tick) to hold **60 FPS** on integrated laptop GPUs and mobile Safari/Chrome.
+  - **Uniform 3D spatial grid hashing** keeps swat/avoidance broadphase checks $O(N)$ instead of $O(N^2)$ across dense swarm waves.
+  - **Zero-install cold start**: boots directly in the viewport with zero sign-up or external binary downloads at [mosquitogame.org](https://mosquitogame.org/).
+
 ## License
 
 MIT
